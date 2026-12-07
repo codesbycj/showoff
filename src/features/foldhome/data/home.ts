@@ -38,15 +38,14 @@ export const cards: CardFace[] = [
     expiry: '09/27',
     tint: 'yellow',
   },
-  // STEP 1.06 volta
-  // {
-  //   id: 'volta',
-  //   scheme: 'VOLTA',
-  //   pan: '•••  •••  •••9743',
-  //   holder: 'Imran Khan',
-  //   expiry: '02/02',
-  //   tint: 'lime',
-  // },
+  {
+    id: 'volta',
+    scheme: 'VOLTA',
+    pan: '•••  •••  •••9743',
+    holder: 'Imran Khan',
+    expiry: '02/02',
+    tint: 'lime',
+  },
 ];
 
 export const fields = { holder: 'Holder', expiry: 'Exp date' };
@@ -55,26 +54,19 @@ export type Action = { id: string; label: string; icon: GlyphName };
 
 export const actions: Action[] = [
   { id: 'deposit', label: 'Deposit', icon: 'deposit' },
-  // STEP 1.09 "Transfer"
-  // { id: 'transfer', label: 'Transfer', icon: 'transfer' },
-  // STEP 1.10 "Withdraw"
-  // { id: 'withdraw', label: 'Withdraw', icon: 'withdraw' },
-  // STEP 1.11 "More"
-  // { id: 'more', label: 'More', icon: 'grid' },
+  { id: 'transfer', label: 'Transfer', icon: 'transfer' },
+  { id: 'withdraw', label: 'Withdraw', icon: 'withdraw' },
+  { id: 'more', label: 'More', icon: 'grid' },
 ];
 
 export type Tx = { id: string; name: string; kind: string; amount: number; icon: GlyphName };
 
 export const txs: Tx[] = [
   { id: 'brody', name: 'Brody Zmymo', kind: 'Sent', amount: -128.08, icon: 'send' },
-  // STEP 1.24 "Gym"
-  // { id: 'gym', name: 'Gym', kind: 'Payment', amount: -30.08, icon: 'dumbbell' },
-  // STEP 1.25 "Salary"
-  // { id: 'salary', name: 'Salary', kind: 'Received', amount: 3607, icon: 'wallet' },
-  // STEP 1.26 "Tuneloop"
-  // { id: 'tunes', name: 'Tuneloop', kind: 'Subscription', amount: -10.99, icon: 'music' },
-  // STEP 1.27 "Nadia Ray"
-  // { id: 'nadia', name: 'Nadia Ray', kind: 'Received', amount: 240, icon: 'send' },
+  { id: 'gym', name: 'Gym', kind: 'Payment', amount: -30.08, icon: 'dumbbell' },
+  { id: 'salary', name: 'Salary', kind: 'Received', amount: 3607, icon: 'wallet' },
+  { id: 'tunes', name: 'Tuneloop', kind: 'Subscription', amount: -10.99, icon: 'music' },
+  { id: 'nadia', name: 'Nadia Ray', kind: 'Received', amount: 240, icon: 'send' },
 ];
 
 export const money = (n: number) =>

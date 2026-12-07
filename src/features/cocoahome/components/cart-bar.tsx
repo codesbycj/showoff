@@ -49,7 +49,6 @@ export function CartBar({ margin, height, radius, onPress }: Props) {
             gap: 12,
           }}
         >
-          {/* STEP 1.18 view
           <View
             style={{
               minWidth: 26,
@@ -63,24 +62,17 @@ export function CartBar({ margin, height, radius, onPress }: Props) {
           >
             <T variant="badge">{String(count)}</T>
           </View>
-          */}
 
           <View style={{ flex: 1 }}>
-            {/* STEP 1.19 label
             <T variant="barLabel">{bar.label}</T>
-            */}
-            {/* STEP 1.20 t
             <T variant="barCount">{`${count} ${count === 1 ? 'item' : 'items'}`}</T>
-            */}
           </View>
 
-          {/* STEP 1.21 image
           <Image
             source={bar.me}
             style={{ width: 40, height: 40, borderRadius: 20 }}
             resizeMode="cover"
           />
-          */}
         </View>
       </Pressable>
     </View>

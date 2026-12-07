@@ -107,9 +107,7 @@ export function TimelineChart({ width, height, margin }: Props) {
           />
         ))}
 
-        {/* STEP 1.09 circle
         <Circle cx={last.x} cy={last.y} r={6} fill={ct.white} stroke={ct.indigo} strokeWidth={3} />
-        */}
       </Svg>
     </View>
   );

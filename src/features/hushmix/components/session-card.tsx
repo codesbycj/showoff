@@ -37,7 +37,6 @@ export function SessionCard({ radius, height, onOpen }: Props) {
           }}
         />
 
-        {/* STEP 1.05 name
         <View style={{ flexDirection: 'row', alignItems: 'center' }}>
           <View style={{ flex: 1 }}>
             <T variant="session">{session.name}</T>
@@ -45,10 +44,8 @@ export function SessionCard({ radius, height, onOpen }: Props) {
           </View>
           <Glyph name="chevron" size={16} color={ct.onDarkMuted} strokeWidth={1.8} />
         </View>
-        */}
 
         <View style={{ flexDirection: 'row', gap: 7, marginTop: 12 }}>
-          {/* STEP 1.06 label
           {tags.map((tag) => (
             <View
               key={tag.id}
@@ -63,7 +60,6 @@ export function SessionCard({ radius, height, onOpen }: Props) {
               <T variant="tag">{tag.label}</T>
             </View>
           ))}
-          */}
         </View>
       </View>
     </Pressable>

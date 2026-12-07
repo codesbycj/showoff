@@ -32,17 +32,14 @@ export function FoundationCard({ radius, height }: Props) {
           }}
         />
 
-        {/* STEP 1.12 foundation label
         <View style={{ flexDirection: 'row', alignItems: 'center' }}>
           <View style={{ flex: 1 }}>
             <T variant="rowTitle">{session.foundationLabel}</T>
           </View>
           <Glyph name="chevron" size={16} color={ct.onDarkMuted} strokeWidth={1.8} />
         </View>
-        */}
 
         <View style={{ flexDirection: 'row', gap: 10, marginTop: 12 }}>
-          {/* STEP 1.13 label
           {picks.map((pick) => (
             <View
               key={pick.id}
@@ -58,7 +55,6 @@ export function FoundationCard({ radius, height }: Props) {
               <T variant="pick">{pick.label}</T>
             </View>
           ))}
-          */}
         </View>
       </View>
     </Pressable>

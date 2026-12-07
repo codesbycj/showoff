@@ -22,22 +22,20 @@ export const lines: Line[] = [
     price: 8,
     image: require('../../../../assets/images/cocoacart/l1.jpg'),
   },
-  // STEP 1.09 "Salted Cashews"
-  // {
-  //   id: 'cashew',
-  //   name: 'Salted Cashews',
-  //   sub: 'Sweet snacks',
-  //   price: 8,
-  //   image: require('../../../../assets/images/cocoacart/l2.jpg'),
-  // },
-  // STEP 1.10 "Coconut Chips"
-  // {
-  //   id: 'coconut',
-  //   name: 'Coconut Chips',
-  //   sub: 'Harvest Lane',
-  //   price: 18,
-  //   image: require('../../../../assets/images/cocoacart/l3.jpg'),
-  // },
+  {
+    id: 'cashew',
+    name: 'Salted Cashews',
+    sub: 'Sweet snacks',
+    price: 8,
+    image: require('../../../../assets/images/cocoacart/l2.jpg'),
+  },
+  {
+    id: 'coconut',
+    name: 'Coconut Chips',
+    sub: 'Harvest Lane',
+    price: 18,
+    image: require('../../../../assets/images/cocoacart/l3.jpg'),
+  },
 ];
 
 export const delivery = { label: 'Delivery Amount', amount: 4 };

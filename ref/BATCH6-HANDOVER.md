@@ -7,6 +7,10 @@ Every screen passes `audit.js` with **no failures and no warnings**, and
 The boards are in `ref/inspo/`; each app's row below names the one it came
 from. `ref/BATCH6-PLAN.md` is the plan this was built to.
 
+Each app's board is in [`ref/boards/`](boards/README.md), one file per app:
+`paws.png`, `nook.png`, `cocoa.png`, `orla.png`, `kiln.png`, `pulp.png`,
+`slurp.png`, `fold.png`, `vaultix.png`, `axis.png`, `hush.png`.
+
 ---
 
 ## Per screen

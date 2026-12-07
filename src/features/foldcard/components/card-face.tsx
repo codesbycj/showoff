@@ -33,9 +33,7 @@ export function CardFace({ margin, width, height }: Props) {
         </View>
 
         <View style={{ marginLeft: 22, marginTop: 26, alignSelf: 'flex-start' }}>
-          {/* STEP 1.04 pan
           <T variant="pan">{face.pan}</T>
-          */}
         </View>
 
         <View
@@ -47,25 +45,16 @@ export function CardFace({ margin, width, height }: Props) {
           }}
         >
           <View>
-            {/* STEP 1.05 holder label
             <T variant="fieldLabel">{face.holderLabel}</T>
-            */}
-            {/* STEP 1.06 holder
             <T variant="fieldValue">{face.holder}</T>
-            */}
           </View>
           <View style={{ minWidth: 96 }}>
-            {/* STEP 1.07 expiry label
             <T variant="fieldLabel">{face.expiryLabel}</T>
-            */}
-            {/* STEP 1.08 expiry
             <T variant="fieldValue">{face.expiry}</T>
-            */}
           </View>
         </View>
       </Folder>
 
-      {/* STEP 1.09 glyph
       <View style={{ position: 'absolute', right: 0, top: (PILL_H - TAP_H) / 2 }}>
         <Pressable accessibilityRole="button" accessibilityLabel={`${face.scheme} options`}>
           <View
@@ -91,7 +80,6 @@ export function CardFace({ margin, width, height }: Props) {
           </View>
         </Pressable>
       </View>
-      */}
     </View>
   );
 }

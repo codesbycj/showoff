@@ -30,9 +30,7 @@ export function ContinueButton({ margin, height, radius, onPress }: Props) {
           gap: 10,
         }}
       >
-        {/* STEP 1.21 cta
         <T variant="cta">{onboarding.cta}</T>
-        */}
         <Glyph name="arrow" size={17} color={ct.onPill} strokeWidth={2} />
       </View>
     </Pressable>

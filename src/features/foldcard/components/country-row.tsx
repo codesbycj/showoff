@@ -48,7 +48,6 @@ export function CountryRow({ margin, width, height, radius }: Props) {
               backgroundColor: '#F4F4F2',
             }}
           >
-            {/* STEP 1.23 view
             <View
               style={{
                 position: 'absolute',
@@ -59,8 +58,6 @@ export function CountryRow({ margin, width, height, radius }: Props) {
                 backgroundColor: '#118050',
               }}
             />
-            */}
-            {/* STEP 1.24 view
             <View
               style={{
                 position: 'absolute',
@@ -71,12 +68,9 @@ export function CountryRow({ margin, width, height, radius }: Props) {
                 backgroundColor: '#C8273B',
               }}
             />
-            */}
           </View>
 
-          {/* STEP 1.25 label
           <T variant="fieldValue">{country.label}</T>
-          */}
         </View>
 
         <Glyph name="chevronDown" size={16} color={ct.muted} strokeWidth={1.8} />

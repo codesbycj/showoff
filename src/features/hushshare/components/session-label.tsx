@@ -15,9 +15,7 @@ export function SessionLabel({ margin, height }: Props) {
   return (
     <View style={{ marginHorizontal: margin, height, justifyContent: 'center' }}>
       <T variant="session">{header.session}</T>
-      {/* STEP 1.09 mood
       <T variant="mood">{header.mood}</T>
-      */}
     </View>
   );
 }

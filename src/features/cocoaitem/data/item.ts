@@ -28,8 +28,7 @@ export const variants: Variant[] = [
     image: require('../../../../assets/images/cocoaitem/v1.jpg'),
     on: true,
   },
-  // STEP 1.13 "Salted"
-  // { id: 'salted', label: 'Salted', image: require('../../../../assets/images/cocoaitem/v2.jpg') },
+  { id: 'salted', label: 'Salted', image: require('../../../../assets/images/cocoaitem/v2.jpg') },
 ];
 
 /** One money format, applied once (R9). */

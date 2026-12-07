@@ -26,12 +26,9 @@ export type Fact = { id: string; label: string; value: string; live?: boolean };
 
 export const facts: Fact[] = [
   { id: 'category', label: 'Category', value: 'Operational' },
-  // STEP 1.11 "Creation date"
-  // { id: 'created', label: 'Creation date', value: 'Nov 15, 2024' },
-  // STEP 1.12 "Latest update"
-  // { id: 'updated', label: 'Latest update', value: 'Dec 23, 2025' },
-  // STEP 1.13 "Status"
-  // { id: 'status', label: 'Status', value: 'In progress', live: true },
+  { id: 'created', label: 'Creation date', value: 'Nov 15, 2024' },
+  { id: 'updated', label: 'Latest update', value: 'Dec 23, 2025' },
+  { id: 'status', label: 'Status', value: 'In progress', live: true },
 ];
 
 export type Assessor = {
@@ -50,14 +47,13 @@ export const assessors: Assessor[] = [
     tint: 'lavender',
     image: require('../../../../assets/images/axisrisk/a1.jpg'),
   },
-  // STEP 1.27 "Casey Brown"
-  // {
-  //   id: 'casey',
-  //   name: 'Casey Brown',
-  //   stage: 'Monitoring',
-  //   tint: 'pink',
-  //   image: require('../../../../assets/images/axisrisk/a2.jpg'),
-  // },
+  {
+    id: 'casey',
+    name: 'Casey Brown',
+    stage: 'Monitoring',
+    tint: 'pink',
+    image: require('../../../../assets/images/axisrisk/a2.jpg'),
+  },
 ];
 
 export const me = require('../../../../assets/images/axisrisk/me.jpg');

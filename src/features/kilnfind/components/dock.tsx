@@ -43,7 +43,6 @@ export function Dock({ height }: Props) {
         }}
       />
 
-      {/* STEP 1.18 glyph
       {tabs.map((tab) => (
         <Pressable
           key={tab.id}
@@ -60,7 +59,6 @@ export function Dock({ height }: Props) {
           />
         </Pressable>
       ))}
-      */}
     </View>
   );
 }

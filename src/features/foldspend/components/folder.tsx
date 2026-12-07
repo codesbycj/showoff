@@ -61,7 +61,6 @@ export function Folder({
         }}
       />
 
-      {/* STEP 1.14 view
       {notched ? (
         <View
           style={{
@@ -76,7 +75,6 @@ export function Folder({
           }}
         />
       ) : null}
-      */}
 
       {children}
     </View>

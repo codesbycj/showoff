@@ -5,7 +5,7 @@
  "assets/images/slurpdish/s-medium.jpg": "4620affa77967d6aa70b4388e3842d0feabcb379c2264677781daa05a8600e78",
  "assets/images/slurpdish/s-small.jpg": "f538338de50869ca7e5a0dfc16dea2e6129301324647433257437a0fc0291eac",
  "src/app/_layout.tsx": "9c9ba1ad3f5f69e957586fc31eac16d41928b676f47c7ebca5e08c52f77c1f4f",
- "src/app/index.tsx": "448b169a4f1c93f7084ae891ca01453e642b906e8595f0adb2f1948b8b6dc0dc",
+ "src/app/index.tsx": "278d984180a4ce556aed38135136a9520dd74ba9634e7d899a5944a7ba778ad3",
  "src/app/slurpdish/index.tsx": "7361e9383b6ab7617a8f302865654b33fa523a2f28eef0b262e4e5d757e1609f",
  "src/components/ui/index.ts": "ee1263a7d730455b0bd9a89b33834b384c729dda505335eac038c0f3488eae6e",
  "src/components/ui/screen.tsx": "a7b5e4b09fb058cc786b4a6e15261aac47c9ce764fc7f699d644edb92d7cd243",

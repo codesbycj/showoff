@@ -18,12 +18,9 @@ export type Kind = { id: string; label: string; on?: boolean };
 
 export const kinds: Kind[] = [
   { id: 'all', label: 'All' },
-  // STEP 1.05 "Choco"
-  // { id: 'choco', label: 'Choco', on: true },
-  // STEP 1.06 "Nuts"
-  // { id: 'nuts', label: 'Nuts' },
-  // STEP 1.07 "Dried"
-  // { id: 'dried', label: 'Dried' },
+  { id: 'choco', label: 'Choco', on: true },
+  { id: 'nuts', label: 'Nuts' },
+  { id: 'dried', label: 'Dried' },
 ];
 
 export type Pack = {
@@ -44,15 +41,14 @@ export const packs: Pack[] = [
     image: require('../../../../assets/images/cocoahome/c1.jpg'),
     tint: 'blush',
   },
-  // STEP 1.14 "Coconut Chips"
-  // {
-  //   id: 'coconut',
-  //   name: 'Coconut Chips',
-  //   sub: 'Sweet snacks',
-  //   price: 18,
-  //   image: require('../../../../assets/images/cocoahome/c2.jpg'),
-  //   tint: 'lime',
-  // },
+  {
+    id: 'coconut',
+    name: 'Coconut Chips',
+    sub: 'Sweet snacks',
+    price: 18,
+    image: require('../../../../assets/images/cocoahome/c2.jpg'),
+    tint: 'lime',
+  },
 ];
 
 export const bar = { label: 'Cart', me: require('../../../../assets/images/cocoahome/me.jpg') };

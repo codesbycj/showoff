@@ -29,16 +29,11 @@ export type Month = { id: string; label: string; value: number };
 
 export const months: Month[] = [
   { id: 'feb', label: 'Feb', value: 1240 },
-  // STEP 1.09 "Mar"
-  // { id: 'mar', label: 'Mar', value: 980 },
-  // STEP 1.10 "Apr"
-  // { id: 'apr', label: 'Apr', value: 1560 },
-  // STEP 1.11 "May"
-  // { id: 'may', label: 'May', value: 2140 },
-  // STEP 1.12 "Jun"
-  // { id: 'jun', label: 'Jun', value: 1820 },
-  // STEP 1.13 "Jul"
-  // { id: 'jul', label: 'Jul', value: 2460 },
+  { id: 'mar', label: 'Mar', value: 980 },
+  { id: 'apr', label: 'Apr', value: 1560 },
+  { id: 'may', label: 'May', value: 2140 },
+  { id: 'jun', label: 'Jun', value: 1820 },
+  { id: 'jul', label: 'Jul', value: 2460 },
 ];
 
 /** Guarded for the empty case: the reveal fills `months` one bar at a time,
@@ -64,18 +59,15 @@ export type Category = { id: string; label: string; value: number; icon: GlyphNa
  *  figure rather than drawn as a tile nothing can see. */
 export const categories: Category[] = [
   { id: 'investments', label: 'Investments', value: 3607, icon: 'bank' },
-  // STEP 1.20 "Travelling"
-  // { id: 'travel', label: 'Travelling', value: 4207.01, icon: 'car' },
-  // STEP 1.21 "Subscriptions"
-  // { id: 'subs', label: 'Subscriptions', value: 1185.99, icon: 'crown' },
+  { id: 'travel', label: 'Travelling', value: 4207.01, icon: 'car' },
+  { id: 'subs', label: 'Subscriptions', value: 1185.99, icon: 'crown' },
 ];
 
 export type Transfer = { id: string; name: string; kind: string; amount: number; icon: GlyphName };
 
 export const transfers: Transfer[] = [
   { id: 'brody', name: 'Brody Zmymo', kind: 'Sent', amount: -128.08, icon: 'arrowUp' },
-  // STEP 1.28 "Nadia Ray"
-  // { id: 'nadia', name: 'Nadia Ray', kind: 'Received', amount: 240, icon: 'arrowDown' },
+  { id: 'nadia', name: 'Nadia Ray', kind: 'Received', amount: 240, icon: 'arrowDown' },
 ];
 
 export const money = (n: number) =>

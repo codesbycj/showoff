@@ -46,7 +46,6 @@ export function FactGrid({ margin, height, radius }: Props) {
         }}
       />
 
-      {/* STEP 1.14 label
       {rows.map((row) => (
         <View key={row[0].id} style={{ height: height / 2, flexDirection: 'row' }}>
           {row.map((cell) => (
@@ -87,7 +86,6 @@ export function FactGrid({ margin, height, radius }: Props) {
           ))}
         </View>
       ))}
-      */}
     </View>
   );
 }

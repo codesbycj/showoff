@@ -45,11 +45,8 @@ export function AddBar({ margin, height, radius, onPress }: Props) {
             }}
           />
 
-          {/* STEP 1.19 cta
           <T variant="cta">{product.cta}</T>
-          */}
 
-          {/* STEP 1.20 glyph
           <View style={{ zIndex: 1 }}>
             <View
               style={{
@@ -64,7 +61,6 @@ export function AddBar({ margin, height, radius, onPress }: Props) {
               <Glyph name="cart" size={19} color={ct.onDark} strokeWidth={1.8} />
             </View>
           </View>
-          */}
         </View>
       </Pressable>
     </View>

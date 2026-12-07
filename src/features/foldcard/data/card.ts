@@ -27,12 +27,9 @@ export type Field = { id: string; label: string; half?: boolean; scheme?: boolea
 
 export const fields: Field[] = [
   { id: 'number', label: 'Card number', scheme: true },
-  // STEP 1.17 "Expiry date"
-  // { id: 'expiry', label: 'Expiry date', half: true },
-  // STEP 1.18 "VCC"
-  // { id: 'vcc', label: 'VCC', half: true },
-  // STEP 1.19 "Card holder"
-  // { id: 'holder', label: 'Card holder' },
+  { id: 'expiry', label: 'Expiry date', half: true },
+  { id: 'vcc', label: 'VCC', half: true },
+  { id: 'holder', label: 'Card holder' },
 ];
 
 export const country = { label: 'Italy' };

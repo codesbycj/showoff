@@ -51,7 +51,6 @@ export function ScoreCard({ margin, width, height, radius }: Props) {
         }}
       />
 
-      {/* STEP 1.05 "Risk score options"
       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
         <T variant="cardLabel">{header.scoreLabel}</T>
 
@@ -69,7 +68,6 @@ export function ScoreCard({ margin, width, height, radius }: Props) {
           </View>
         </Pressable>
       </View>
-      */}
 
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
         <View
@@ -82,7 +80,6 @@ export function ScoreCard({ margin, width, height, radius }: Props) {
             backgroundColor: ct.indigo,
           }}
         >
-          {/* STEP 1.06 linear gradient
           <Svg width={filled} height={barH} style={{ position: 'absolute', top: 0, left: 0 }}>
             <Defs>
               <LinearGradient id={gid} x1="0" y1="0" x2="1" y2="0">
@@ -92,16 +89,12 @@ export function ScoreCard({ margin, width, height, radius }: Props) {
             </Defs>
             <Rect x="0" y="0" width={filled} height={barH} fill={`url(#${gid})`} />
           </Svg>
-          */}
 
           <View style={{ flex: 1, justifyContent: 'center', paddingLeft: 18 }}>
-            {/* STEP 1.07 t
             <T variant="grade">{`${score.grade} ${score.value}`}</T>
-            */}
           </View>
         </View>
 
-        {/* STEP 1.08 view
         <View
           style={{
             flex: 1,
@@ -110,7 +103,6 @@ export function ScoreCard({ margin, width, height, radius }: Props) {
             backgroundColor: ct.magenta,
           }}
         />
-        */}
       </View>
     </View>
   );

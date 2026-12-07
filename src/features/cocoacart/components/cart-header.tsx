@@ -30,7 +30,6 @@ export function CartHeader({ margin, height }: Props) {
     >
       <T variant="itemName">{header.title}</T>
 
-      {/* STEP 1.02 view
       <View
         style={{
           minWidth: 30,
@@ -44,7 +43,6 @@ export function CartHeader({ margin, height }: Props) {
       >
         <T variant="badge">{String(lines.length)}</T>
       </View>
-      */}
     </View>
   );
 }

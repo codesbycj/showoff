@@ -33,7 +33,6 @@ export function AssessorList({ margin, rowH, radius }: Props) {
         }}
       />
 
-      {/* STEP 1.26 name
       {assessors.map((assessor) => (
         <Pressable
           key={assessor.id}
@@ -75,7 +74,6 @@ export function AssessorList({ margin, rowH, radius }: Props) {
           </View>
         </Pressable>
       ))}
-      */}
     </View>
   );
 }

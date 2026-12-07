@@ -27,9 +27,7 @@ export function ResultHeader({ margin, height }: Props) {
       }}
     >
       <T variant="resultCount">{`${results.length} pieces`}</T>
-      {/* STEP 1.06 sort
       <T variant="resultSort">{resultsLabel.sort}</T>
-      */}
     </View>
   );
 }

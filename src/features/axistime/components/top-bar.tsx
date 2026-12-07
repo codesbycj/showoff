@@ -53,7 +53,6 @@ export function TopBar({ margin, height, onBack }: Props) {
           }}
         >
           <Glyph name="grid" size={18} color={ct.ink} strokeWidth={1.7} />
-          {/* STEP 1.02 badge
           <View
             style={{
               minWidth: 22,
@@ -66,7 +65,6 @@ export function TopBar({ margin, height, onBack }: Props) {
           >
             <T variant="count">{header.badge}</T>
           </View>
-          */}
         </View>
       </Pressable>
     </View>

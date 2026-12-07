@@ -35,7 +35,6 @@ export function GreetRow({ margin, height }: Props) {
         <T variant="welcome">{header.welcome}</T>
       </View>
 
-      {/* STEP 1.02 "Scan a code"
       <Pressable accessibilityRole="button" accessibilityLabel="Scan a code">
         <View style={{ width: 56, alignItems: 'center', gap: 4 }}>
           <Svg width={44} height={44}>
@@ -50,7 +49,6 @@ export function GreetRow({ margin, height }: Props) {
           <Glyph name="qr" size={16} color={ct.ink} strokeWidth={1.6} />
         </View>
       </Pressable>
-      */}
     </View>
   );
 }

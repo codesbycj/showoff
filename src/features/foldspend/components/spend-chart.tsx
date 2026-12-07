@@ -46,7 +46,6 @@ export function SpendChart({ margin, width, height }: Props) {
             ))}
           </View>
 
-          {/* STEP 1.07 label
           <View style={{ flex: 1 }}>
             <View style={{ height: plotH, justifyContent: 'space-between' }}>
               {scale.map((tick) => (
@@ -94,11 +93,9 @@ export function SpendChart({ margin, width, height }: Props) {
               ))}
             </View>
           </View>
-          */}
         </View>
       </Folder>
 
-      {/* STEP 1.08 range
       <View style={{ position: 'absolute', right: 0, top: (PILL_H - TAP_H) / 2 }}>
         <Pressable accessibilityRole="button" accessibilityLabel={`Range: ${header.range}`}>
           <View
@@ -127,7 +124,6 @@ export function SpendChart({ margin, width, height }: Props) {
           </View>
         </Pressable>
       </View>
-      */}
     </View>
   );
 }

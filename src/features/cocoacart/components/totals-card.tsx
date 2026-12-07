@@ -19,7 +19,6 @@ type Props = { height: number; radius: number };
 export function TotalsCard({ height, radius }: Props) {
   return (
     <View style={{ height, borderRadius: radius, backgroundColor: ct.yellow, overflow: 'hidden' }}>
-      {/* STEP 1.14 image
       <Image
         source={totals.image}
         style={{
@@ -32,25 +31,16 @@ export function TotalsCard({ height, radius }: Props) {
         }}
         resizeMode="cover"
       />
-      */}
 
       <View style={{ paddingLeft: 16, paddingTop: 14, paddingRight: height * 0.9 }}>
         <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-          {/* STEP 1.15 label
           <T variant="totalLabel">{delivery.label}</T>
-          */}
-          {/* STEP 1.16 t
           <T variant="totalLabel">{money(delivery.amount)}</T>
-          */}
         </View>
 
         <View style={{ height: 10 }} />
-        {/* STEP 1.17 label
         <T variant="totalLabel">{totals.label}</T>
-        */}
-        {/* STEP 1.18 t
         <T variant="totalBig">{money(total())}</T>
-        */}
       </View>
     </View>
   );

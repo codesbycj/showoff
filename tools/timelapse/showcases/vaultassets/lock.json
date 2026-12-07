@@ -1,7 +1,7 @@
 {
  "assets/images/vaultassets/CREDITS.md": "e02bd992faeb8e70ec3b32a5bea806811ec991f6a4339a31912bcc5435c8f9ab",
  "src/app/_layout.tsx": "9c9ba1ad3f5f69e957586fc31eac16d41928b676f47c7ebca5e08c52f77c1f4f",
- "src/app/index.tsx": "448b169a4f1c93f7084ae891ca01453e642b906e8595f0adb2f1948b8b6dc0dc",
+ "src/app/index.tsx": "b72152707a5c224f3ca90b5dde17e48d0113a0f881aae9c209762e4e33554f93",
  "src/app/vaultassets/index.tsx": "59f04be9f601c94b85493c3a8382128b3f63fe5087931a16a250b0889248d8d5",
  "src/components/ui/index.ts": "ee1263a7d730455b0bd9a89b33834b384c729dda505335eac038c0f3488eae6e",
  "src/components/ui/screen.tsx": "a7b5e4b09fb058cc786b4a6e15261aac47c9ce764fc7f699d644edb92d7cd243",

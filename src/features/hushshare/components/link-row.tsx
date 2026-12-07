@@ -33,12 +33,9 @@ export function LinkRow({ margin, height, radius }: Props) {
       }}
     >
       <T variant="link" numberOfLines={1}>
-        {/* STEP 1.13 link
         {header.link}
-        */}
       </T>
 
-      {/* STEP 1.14 copy
       <Pressable accessibilityRole="button" accessibilityLabel={header.copy}>
         <View style={{ height: 44, justifyContent: 'center' }}>
           <View
@@ -57,7 +54,6 @@ export function LinkRow({ margin, height, radius }: Props) {
           </View>
         </View>
       </Pressable>
-      */}
     </View>
   );
 }

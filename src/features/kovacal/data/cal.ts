@@ -15,8 +15,7 @@ export type Mode = { id: string; label: string; on?: boolean };
 
 export const modes: Mode[] = [
   { id: 'weekly', label: 'Weekly', on: true },
-  // STEP 1.10 "Monthly"
-  // { id: 'monthly', label: 'Monthly' },
+  { id: 'monthly', label: 'Monthly' },
 ];
 
 /** The day the calendar is open on, and the week around it. */
@@ -51,8 +50,7 @@ export type Option = {
 export const options: Option[] = [
   { id: 'me', title: 'Remind me', body: 'Only visible to you', glyph: 'profile' },
   { id: 'space', title: 'Remind the space', body: 'Visible to everyone in it', glyph: 'stacks' },
-  // STEP 1.17 "Send to a collaborator"
-  // { id: 'send', title: 'Send to a collaborator', body: 'Notifies them directly', glyph: 'inbox' },
+  { id: 'send', title: 'Send to a collaborator', body: 'Notifies them directly', glyph: 'inbox' },
 ];
 
 export const job = {
@@ -69,11 +67,8 @@ export type Tab = {
 
 export const tabs: Tab[] = [
   { id: 'home', label: 'Home', glyph: 'home' },
-  // STEP 1.23 "Inbox"
-  // { id: 'inbox', label: 'Inbox', glyph: 'inbox' },
-  // STEP 1.24 "Jobs"
-  // { id: 'jobs', label: 'Jobs', glyph: 'stacks' },
+  { id: 'inbox', label: 'Inbox', glyph: 'inbox' },
+  { id: 'jobs', label: 'Jobs', glyph: 'stacks' },
   { id: 'me', label: 'Account', glyph: 'profile' },
-  // STEP 1.25 "New"
-  // { id: 'new', label: 'New', glyph: 'plus' },
+  { id: 'new', label: 'New', glyph: 'plus' },
 ];

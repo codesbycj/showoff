@@ -25,14 +25,10 @@ export type Target = { id: string; label: string; icon: GlyphName };
 
 export const targets: Target[] = [
   { id: 'story', label: 'Story', icon: 'story' },
-  // STEP 1.18 "Message"
-  // { id: 'message', label: 'Message', icon: 'chat' },
-  // STEP 1.19 "Copy link"
-  // { id: 'link', label: 'Copy link', icon: 'link' },
-  // STEP 1.20 "Mail"
-  // { id: 'mail', label: 'Mail', icon: 'mail' },
-  // STEP 1.21 "More"
-  // { id: 'more', label: 'More', icon: 'more' },
+  { id: 'message', label: 'Message', icon: 'chat' },
+  { id: 'link', label: 'Copy link', icon: 'link' },
+  { id: 'mail', label: 'Mail', icon: 'mail' },
+  { id: 'more', label: 'More', icon: 'more' },
 ];
 
 /** The artwork is generated from these, not traced: a contour is an idea, and

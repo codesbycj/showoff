@@ -17,10 +17,8 @@ export type Mood = { id: string; label: string };
  */
 export const moods: Mood[] = [
   { id: 'sleep', label: 'Sleep' },
-  // STEP 1.16 "Focus"
-  // { id: 'focus', label: 'Focus' },
-  // STEP 1.17 "Calm"
-  // { id: 'calm', label: 'Calm' },
+  { id: 'focus', label: 'Focus' },
+  { id: 'calm', label: 'Calm' },
 ];
 
 export type Dot = { id: string; label: string; on?: boolean };
@@ -35,10 +33,8 @@ export type Dot = { id: string; label: string; on?: boolean };
  */
 export const dots: Dot[] = [
   { id: 'p1', label: 'Page 1 of 3', on: true },
-  // STEP 1.06 "Page 2 of 3"
-  // { id: 'p2', label: 'Page 2 of 3' },
-  // STEP 1.07 "Page 3 of 3"
-  // { id: 'p3', label: 'Page 3 of 3' },
+  { id: 'p2', label: 'Page 2 of 3' },
+  { id: 'p3', label: 'Page 3 of 3' },
 ];
 
 export const onboarding = {

@@ -39,7 +39,6 @@ export function MotiveCard({ radius, height }: Props) {
         }}
       />
 
-      {/* STEP 1.16 motive label
       <Pressable accessibilityRole="button" accessibilityLabel={session.motiveLabel}>
         <View
           style={{
@@ -56,7 +55,6 @@ export function MotiveCard({ radius, height }: Props) {
           <Glyph name="chevron" size={16} color={ct.onDarkMuted} strokeWidth={1.8} />
         </View>
       </Pressable>
-      */}
 
       <View
         style={{
@@ -67,7 +65,6 @@ export function MotiveCard({ radius, height }: Props) {
           paddingTop: 10,
         }}
       >
-        {/* STEP 1.17 linear gradient
         <View style={{ width: disc, height: disc }}>
           <Svg width={disc} height={disc}>
             <Defs>
@@ -81,14 +78,11 @@ export function MotiveCard({ radius, height }: Props) {
             <Circle cx={disc / 2} cy={disc / 2} r={disc / 6} fill={ct.card} />
           </Svg>
         </View>
-        */}
 
-        {/* STEP 1.18 genre
         <View style={{ flex: 1 }}>
           <T variant="genre">{session.genre}</T>
           <T variant="track">{session.track}</T>
         </View>
-        */}
 
         <Pressable accessibilityRole="button" accessibilityLabel={`Download ${session.track}`}>
           <View style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>

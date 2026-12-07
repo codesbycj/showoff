@@ -77,11 +77,8 @@ export function CardStack({ margin, width, cardH, peek, onOpen }: Props) {
         </View>
       </Folder>
 
-      {/* STEP 1.04 tab
       {tab(ct.navy, header.add, 'plus', true)}
-      */}
 
-      {/* STEP 1.05 scheme
       {cards.map((card, i) => (
         <View key={card.id} style={{ position: 'absolute', left: 0, top: peek * (i + 1) }}>
           <Folder
@@ -131,7 +128,6 @@ export function CardStack({ margin, width, cardH, peek, onOpen }: Props) {
           {tab(tints[card.tint], `${card.scheme} options`, 'more', false)}
         </View>
       ))}
-      */}
     </View>
   );
 }

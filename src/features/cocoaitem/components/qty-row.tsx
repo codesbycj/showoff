@@ -49,7 +49,6 @@ export function QtyRow({ margin, height }: Props) {
         </View>
       </Pressable>
 
-      {/* STEP 1.15 view
       <View
         style={{
           paddingHorizontal: 18,
@@ -62,7 +61,6 @@ export function QtyRow({ margin, height }: Props) {
       >
         <T variant="pill">{money(total())}</T>
       </View>
-      */}
     </View>
   );
 }

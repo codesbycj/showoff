@@ -18,18 +18,12 @@ export type Day = { id: string; label: string; risk: number; threat: number };
 
 export const days: Day[] = [
   { id: 'mon', label: 'Mon', risk: 38, threat: 62 },
-  // STEP 1.10 "Tue"
-  // { id: 'tue', label: 'Tue', risk: 30, threat: 70 },
-  // STEP 1.11 "Wed"
-  // { id: 'wed', label: 'Wed', risk: 52, threat: 58 },
-  // STEP 1.12 "Thu"
-  // { id: 'thu', label: 'Thu', risk: 20, threat: 72 },
-  // STEP 1.13 "Fri"
-  // { id: 'fri', label: 'Fri', risk: 26, threat: 64 },
-  // STEP 1.14 "Sat"
-  // { id: 'sat', label: 'Sat', risk: 44, threat: 48 },
-  // STEP 1.15 "Sun"
-  // { id: 'sun', label: 'Sun', risk: 86, threat: 40 },
+  { id: 'tue', label: 'Tue', risk: 30, threat: 70 },
+  { id: 'wed', label: 'Wed', risk: 52, threat: 58 },
+  { id: 'thu', label: 'Thu', risk: 20, threat: 72 },
+  { id: 'fri', label: 'Fri', risk: 26, threat: 64 },
+  { id: 'sat', label: 'Sat', risk: 44, threat: 48 },
+  { id: 'sun', label: 'Sun', risk: 86, threat: 40 },
 ];
 
 /** The axis top is the first round ten at or above the tallest reading of
@@ -60,14 +54,13 @@ export const entries: Entry[] = [
     priority: 5,
     tone: 'dark',
   },
-  // STEP 1.22 "Supplier data encryption attack"
-  // {
-  //   id: 'threat',
-  //   kind: 'Threat',
-  //   title: 'Supplier data encryption attack',
-  //   priority: 2,
-  //   tone: 'light',
-  // },
+  {
+    id: 'threat',
+    kind: 'Threat',
+    title: 'Supplier data encryption attack',
+    priority: 2,
+    tone: 'light',
+  },
 ];
 
 export const priorityLabel = 'Priority';

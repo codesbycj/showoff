@@ -27,9 +27,7 @@ export function PayButton({ margin, height, radius, onPress }: Props) {
             justifyContent: 'center',
           }}
         >
-          {/* STEP 1.22 pay
           <T variant="cta">{header.pay}</T>
-          */}
         </View>
       </Pressable>
     </View>

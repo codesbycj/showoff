@@ -32,7 +32,6 @@ export function TimerCard({ radius, height }: Props) {
           }}
         />
 
-        {/* STEP 1.10 timer label
         <View style={{ flexDirection: 'row', alignItems: 'center' }}>
           <View style={{ flex: 1 }}>
             <T variant="rowTitle">{session.timerLabel}</T>
@@ -40,7 +39,6 @@ export function TimerCard({ radius, height }: Props) {
           </View>
           <Glyph name="chevron" size={16} color={ct.onDarkMuted} strokeWidth={1.8} />
         </View>
-        */}
       </View>
     </Pressable>
   );

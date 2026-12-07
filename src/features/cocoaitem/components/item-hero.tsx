@@ -24,7 +24,6 @@ export function ItemHero({ width, height, variant, margin }: Props) {
         resizeMode="cover"
       />
 
-      {/* STEP 1.11 claim
       <View
         style={{
           position: 'absolute',
@@ -38,10 +37,8 @@ export function ItemHero({ width, height, variant, margin }: Props) {
       >
         <T variant="claim">{product.claim}</T>
       </View>
-      */}
 
       <View style={{ position: 'absolute', right: margin + 14, top: 18, gap: 10 }}>
-        {/* STEP 1.12 image
         {variants.map((v) => (
           <Pressable
             key={v.id}
@@ -63,7 +60,6 @@ export function ItemHero({ width, height, variant, margin }: Props) {
             />
           </Pressable>
         ))}
-        */}
       </View>
     </View>
   );

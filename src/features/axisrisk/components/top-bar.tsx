@@ -36,7 +36,6 @@ export function TopBar({ margin, height, onProfile }: Props) {
         </View>
       </Pressable>
 
-      {/* STEP 1.02 badge
       <Pressable accessibilityRole="button" accessibilityLabel={`Boards, ${header.badge}`}>
         <View
           style={{
@@ -64,7 +63,6 @@ export function TopBar({ margin, height, onProfile }: Props) {
           </View>
         </View>
       </Pressable>
-      */}
     </View>
   );
 }

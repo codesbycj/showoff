@@ -16,9 +16,7 @@ export function OnboardTitle({ margin, height }: Props) {
   return (
     <View style={{ marginHorizontal: margin, height, justifyContent: 'flex-end' }}>
       <T variant="display">{onboarding.displayTop}</T>
-      {/* STEP 1.11 display bottom
       <T variant="display">{onboarding.displayBottom}</T>
-      */}
     </View>
   );
 }

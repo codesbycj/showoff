@@ -27,13 +27,10 @@ export function ReminderOptions({ margin, height, rowH, radius }: Props) {
         paddingHorizontal: 14,
       }}
     >
-      {/* STEP 1.15 title
       <View style={{ height: 44, justifyContent: 'center' }}>
         <T variant="section">{reminder.title}</T>
       </View>
-      */}
 
-      {/* STEP 1.16 title
       {options.map((option, i) => (
         <Pressable
           key={option.id}
@@ -72,7 +69,6 @@ export function ReminderOptions({ margin, height, rowH, radius }: Props) {
           </View>
         </Pressable>
       ))}
-      */}
     </View>
   );
 }

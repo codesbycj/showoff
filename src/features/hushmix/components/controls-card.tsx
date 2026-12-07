@@ -36,7 +36,6 @@ export function ControlsCard({ radius, height, width }: Props) {
         }}
       />
 
-      {/* STEP 1.20 controls label
       <Pressable accessibilityRole="button" accessibilityLabel={session.controlsLabel}>
         <View
           style={{
@@ -53,15 +52,11 @@ export function ControlsCard({ radius, height, width }: Props) {
           <Glyph name="chevron" size={16} color={ct.onDarkMuted} strokeWidth={1.8} />
         </View>
       </Pressable>
-      */}
 
       <View style={{ paddingHorizontal: 18, paddingTop: 16 }}>
         <View style={{ height: knob, justifyContent: 'center' }}>
-          {/* STEP 1.21 view
           <View style={{ height: 3, borderRadius: 1.5, backgroundColor: ct.line }} />
-          */}
 
-          {/* STEP 1.22 view
           <View
             style={{
               position: 'absolute',
@@ -72,9 +67,7 @@ export function ControlsCard({ radius, height, width }: Props) {
               backgroundColor: ct.onDark,
             }}
           />
-          */}
 
-          {/* STEP 1.23 view
           <View
             style={{
               position: 'absolute',
@@ -85,15 +78,12 @@ export function ControlsCard({ radius, height, width }: Props) {
               backgroundColor: ct.onDark,
             }}
           />
-          */}
         </View>
 
-        {/* STEP 1.24 relaxed
         <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 8 }}>
           <T variant="edge">{session.relaxed}</T>
           <T variant="edge">{session.intense}</T>
         </View>
-        */}
       </View>
     </View>
   );

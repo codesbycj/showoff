@@ -40,9 +40,7 @@ export function SearchRow({ margin, height }: Props) {
         hitSlop={{ top: 12, bottom: 12, left: 10, right: 10 }}
       >
         <View style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
-          {/* STEP 1.02 glyph
           <Glyph name="sort" size={19} color={ct.ink} strokeWidth={1.8} />
-          */}
         </View>
       </Pressable>
     </View>

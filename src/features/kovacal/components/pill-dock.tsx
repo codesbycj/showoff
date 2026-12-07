@@ -37,7 +37,6 @@ export function PillDock({ margin, height, bottom, active = 'home', onCalendar }
       }}
       pointerEvents="box-none"
     >
-      {/* STEP 1.21 glyph
       <View
         style={{
           flex: 1,
@@ -85,9 +84,7 @@ export function PillDock({ margin, height, bottom, active = 'home', onCalendar }
           );
         })}
       </View>
-      */}
 
-      {/* STEP 1.22 glyph
       {extra ? (
         <Pressable accessibilityRole="button" accessibilityLabel={extra.label}>
           <View
@@ -109,7 +106,6 @@ export function PillDock({ margin, height, bottom, active = 'home', onCalendar }
           </View>
         </Pressable>
       ) : null}
-      */}
     </View>
   );
 }

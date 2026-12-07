@@ -23,10 +23,8 @@ export type Tab = { id: string; label: string; count?: string; on?: boolean };
 
 export const tabs: Tab[] = [
   { id: 'profile', label: 'Risk profile', on: true },
-  // STEP 1.06 "Key indicators"
-  // { id: 'indicators', label: 'Key indicators', count: '2' },
-  // STEP 1.07 "Tasks"
-  // { id: 'tasks', label: 'Tasks', count: '5' },
+  { id: 'indicators', label: 'Key indicators', count: '2' },
+  { id: 'tasks', label: 'Tasks', count: '5' },
 ];
 
 export type Cell = {
@@ -39,18 +37,15 @@ export type Cell = {
 
 export const cells: Cell[] = [
   { id: 'source', label: 'Risk source', value: 'General' },
-  // STEP 1.15 "Residual risk score"
-  // { id: 'residual', label: 'Residual risk score', value: '2 of 5', tint: 'pink', dot: 'magenta' },
-  // STEP 1.16 "Inherent risk score"
-  // {
-  //   id: 'inherent',
-  //   label: 'Inherent risk score',
-  //   value: '5 of 5',
-  //   tint: 'lavender',
-  //   dot: 'indigo',
-  // },
-  // STEP 1.17 "Risk methodology"
-  // { id: 'method', label: 'Risk methodology', value: 'Enterprise risk management' },
+  { id: 'residual', label: 'Residual risk score', value: '2 of 5', tint: 'pink', dot: 'magenta' },
+  {
+    id: 'inherent',
+    label: 'Inherent risk score',
+    value: '5 of 5',
+    tint: 'lavender',
+    dot: 'indigo',
+  },
+  { id: 'method', label: 'Risk methodology', value: 'Enterprise risk management' },
 ];
 
 export type Face = { id: string; image: ImageSourcePropType };
@@ -67,26 +62,24 @@ export const groups: Group[] = [
     ],
     more: '+1',
   },
-  // STEP 1.19 "Managers"
-  // {
-  //   id: 'managers',
-  //   label: 'Managers',
-  //   faces: [
-  //     { id: 'm1', image: require('../../../../assets/images/axisprofile/m1.jpg') },
-  //     { id: 'm2', image: require('../../../../assets/images/axisprofile/m2.jpg') },
-  //   ],
-  //   more: '+6',
-  // },
-  // STEP 1.20 "Stakeholders"
-  // {
-  //   id: 'stakeholders',
-  //   label: 'Stakeholders',
-  //   faces: [
-  //     { id: 's1', image: require('../../../../assets/images/axisprofile/s1.jpg') },
-  //     { id: 's2', image: require('../../../../assets/images/axisprofile/s2.jpg') },
-  //   ],
-  //   more: '+4',
-  // },
+  {
+    id: 'managers',
+    label: 'Managers',
+    faces: [
+      { id: 'm1', image: require('../../../../assets/images/axisprofile/m1.jpg') },
+      { id: 'm2', image: require('../../../../assets/images/axisprofile/m2.jpg') },
+    ],
+    more: '+6',
+  },
+  {
+    id: 'stakeholders',
+    label: 'Stakeholders',
+    faces: [
+      { id: 's1', image: require('../../../../assets/images/axisprofile/s1.jpg') },
+      { id: 's2', image: require('../../../../assets/images/axisprofile/s2.jpg') },
+    ],
+    more: '+4',
+  },
 ];
 
 export const description = {
